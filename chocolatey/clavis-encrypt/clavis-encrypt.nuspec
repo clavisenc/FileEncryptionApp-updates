@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2015/06/nuspec.xsd">
+  <metadata>
+    <id>clavis-encrypt</id>
+    <version>3.18.3</version>
+    <packageSourceUrl>https://github.com/clavisenc/FileEncryptionApp-updates/tree/main/chocolatey/clavis-encrypt</packageSourceUrl>
+    <owners>ostiarii</owners>
+    <title>Clavis Encrypt</title>
+    <authors>Clavis Encryption</authors>
+    <projectUrl>https://clavisenc.com</projectUrl>
+    <iconUrl>https://clavisenc.com/assets/img/icon-512.png</iconUrl>
+    <copyright>© 2026 Clavis Encryption</copyright>
+    <licenseUrl>https://clavisenc.com/terms.html</licenseUrl>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <docsUrl>https://clavisenc.com/help.html</docsUrl>
+    <tags>clavis-encrypt encryption file-encryption password-protect aes-256 argon2 post-quantum privacy security freemium</tags>
+    <summary>Encrypt files with a password on your PC. No account, nothing uploaded.</summary>
+    <description><![CDATA[Clavis Encrypt locks the files you choose with a password, right on your PC.
+
+Each file becomes its own encrypted `.enc` file that opens with a double-click. There is no container or drive to create, so it also works on Windows 10 and 11 Home, which have no BitLocker. Right-click a file in File Explorer and choose **Clavis > Encrypt**, or drag files onto the window.
+
+## How it protects files
+- AES-256-GCM encryption with a key derived from your password by Argon2id; tampering is detected on every decrypt.
+- A one-time recovery key, protected with post-quantum encryption (X25519 + ML-KEM-768), gets you back in if you forget your password.
+- No account, no cloud, works offline.
+
+## Free and paid
+- **Free** (no time limit): encrypt and decrypt files, shred files, and send a file with a password that opens in any browser. Same encryption as the paid plans.
+- **Pro** (USD 24) and **Premium** (USD 34) are one-time purchases with a free 7-day trial. They add whole-folder encryption, watch folders, a finder for sensitive documents, encrypting into OneDrive, Google Drive or Dropbox folders, sharing, team folders and a command line.
+
+## Good to know
+- The app is closed source and has not been independently audited. Its [file format is published](https://clavisenc.com/format.html), and a free open-source decryptor opens any file with just the password, so your files are never tied to the app.
+- Available in English, French, German, Tamil and Hindi.
+- The installer is per-user: the app is installed for the account that runs `choco install`.
+]]></description>
+    <releaseNotes>https://github.com/clavisenc/FileEncryptionApp-updates/releases/tag/v3.18.3</releaseNotes>
+  </metadata>
+  <files>
+    <file src="tools\**" target="tools" />
+  </files>
+</package>
