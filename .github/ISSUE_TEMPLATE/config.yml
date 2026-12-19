@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question
+    url: https://github.com/clavisenc/FileEncryptionApp-updates/discussions/categories/q-a
+    about: How do I...? Is this normal? Ask in Q&A, where answers help the next person too.
+  - name: Help centre
+    url: https://clavisenc.com/help.html
+    about: Step-by-step guides for installing, encrypting, recovery keys and more.
+  - name: Licences, orders or anything private
+    url: mailto:hello@clavisenc.com
+    about: Email us. Never post licence keys, recovery keys or passwords on GitHub.

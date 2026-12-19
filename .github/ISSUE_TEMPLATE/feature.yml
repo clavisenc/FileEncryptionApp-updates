@@ -1,0 +1,29 @@
+name: Feature request
+description: An idea that would make Clavis Encrypt more useful to you.
+labels: ["idea"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea. This page is public, so please don't include anything private.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The job or problem behind the idea, in your own words. This matters more than the solution.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+      description: How you imagine it working.
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who would use it?
+      options:
+        - Just me, on my own PC
+        - A small office or team
+        - Clients I send files to
+        - Other

@@ -1,0 +1,55 @@
+name: Bug report
+description: Something in Clavis Encrypt doesn't work as expected.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. **This page is public:** never paste passwords, recovery keys,
+        licence keys, PC codes or the contents of your files here. For anything private, email hello@clavisenc.com.
+  - type: input
+    id: version
+    attributes:
+      label: Clavis version
+      description: Settings > About, for example 3.18.3
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows 11
+        - Windows 10
+        - Linux (Ubuntu, Debian or similar)
+        - Other
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: How you installed it
+      options:
+        - Installer (Clavis-Setup.exe)
+        - Portable ZIP
+        - Microsoft Store
+        - winget
+        - Chocolatey
+        - Linux .deb
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead. Error messages help a lot.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce (if you can)
+      placeholder: |
+        1. Open Clavis
+        2. Right-click a folder > Clavis > Encrypt
+        3. ...
